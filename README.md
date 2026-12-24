@@ -6,10 +6,12 @@ It is not the original source: internal names and code layout are new, behavior 
 > The original client has no license. This is a personal reverse engineering study; redistribution needs the author's permission.
 
 ## Accuracy
+**The structure may not be exact, but the features that are done work almost identically to the original.** The parts still missing are listed in [Status](docs/status.md).
+
 This code was reconstructed from a compiled DLL, where most names no longer exist. Do not read it as the original source:
 - **Names may not be exact.** Many function, variable, class and file names were chosen during the rebuild; the originals are unknown.
 - **The structure may differ**: how the code is split into files, the order of functions, the comments.
-- **Offsets, types and behavior can contain mistakes.** Several parts were only tested outside the game, and some features are missing. See [Status](docs/status.md).
+- **Offsets, types and behavior can contain mistakes.** Several parts were only tested outside the game.
 - Text shown in the client (module names, settings, commands) was read from the original DLL, except the start notification, which is specific to this version.
 
 ## Documentation
