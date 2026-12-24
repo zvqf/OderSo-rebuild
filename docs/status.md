@@ -42,3 +42,5 @@ These modules exist in the menu and keep their settings, but the listed part has
 | Skin change | not connected |
 
 Global settings without effect: Renderer, Highlight copy text, Shown profile picture.
+
+**Modules blocked by server:** the original downloads [`blocked.json`](https://raw.githubusercontent.com/marioCST/oderso-stuff/refs/heads/main/blocked.json), a list of modules it turns off on some servers. This version does not download it and has no internet access of its own, so those modules stay available. Only the limits written inside the modules apply. Check the rules of the server you play on.
