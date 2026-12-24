@@ -1,0 +1,22 @@
+#include <windows.h>
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 2,0,12,0
+PRODUCTVERSION 2,0,12,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "OderSo Client rebuild for Minecraft Bedrock 26.5x"
+            VALUE "FileVersion", "2.0.12"
+            VALUE "ProductName", "OderSo rebuild"
+            VALUE "ProductVersion", "2.0.12"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

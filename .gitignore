@@ -1,0 +1,9 @@
+# build output
+build/
+bin/
+*.dll
+*.pdb
+*.log
+
+# raw decompiler output
+decompiled/
