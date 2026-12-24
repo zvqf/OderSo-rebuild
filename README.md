@@ -30,13 +30,6 @@ Windows, Visual Studio with C++ and CMake 3.21 or later. No other dependency.
 
 The DLL is `build\Release\OderSo-reconstruit.dll`.
 
-## Test
-    build\Release\verify.exe tests\reference.tsv
-    build\Release\fake_game.exe <empty folder>
-
-`verify` compares the code with values recorded from the original DLL. `fake_game` runs the hooks, drawing, menu and commands against a simulated game.
-`build\Release\docgen.exe docs` regenerates the module, command and setting pages.
-
 ## Layout
 | Folder | Content |
 |---|---|
@@ -45,5 +38,4 @@ The DLL is `build\Release\OderSo-reconstruit.dll`.
 | `src/sdk` | what modules see of the game |
 | `src/game` | binding with the real game: addresses, hooks, rendering, sounds |
 | `dll` | entry point, images, file properties |
-| `tests`, `tools` | comparisons, documentation generator |
-| `docs` | documentation, tables taken from the original DLL (`*.tsv`) |
+| `docs` | documentation |

@@ -13,7 +13,6 @@
 | `src/modules`, `src/commands` | only use `sdk::`; they never touch a game address |
 | `src/sdk/Game.h` | `Backend`: the state of the game and the functions modules can call |
 | `src/game` | fills `Backend` from the real game |
-| `tests` | fill the same `Backend` with known values |
 
 ## `src/game`
 | File | Role |
@@ -32,7 +31,7 @@ The client does not use ImGui: everything is drawn with the game's tessellator a
 ## Reading the comments
 A number such as `0x52e290` is the address of the matching function in the original DLL (image base removed).
 A number after a field is its offset, checked at compile time by `ODERSO_OFFSET`.
-The module and `Backend` layouts are the original ones, so the tables of `docs/*.tsv` can be used with the code.
+The module and `Backend` layouts are the original ones.
 
 ## Protection against errors
 Game reads run inside `guarded` and `safely`. An invalid read skips that step, writes it to the log, and turns off the module at fault.
@@ -41,8 +40,8 @@ Game reads run inside `guarded` and `safely`. An invalid read skips that step, w
 1. Derive from `Module`, `HudModule` (movable box) or `TextHudModule` (one line of text).
 2. Declare the settings in the constructor with `addBool`, `addFloat`, `addEnum`...
 3. Override what you need: `onTick`, `onFrame`, `onRenderLevel`, `onSendPacket`, `getText`...
-4. Register it in `src/core/ModuleManager.cpp`. The menu, the configuration and `docgen` pick it up.
+4. Register it in `src/core/ModuleManager.cpp`. The menu and the configuration pick it up.
 
 ## Adding a hook
 Add a detour and its `original` pointer in `Extras.cpp`, then one `add(name, key, call, detour, original)` line in `install`.
-`key` is the signature key; `call` is true when the signature points at a `CALL` to follow. Add a matching case in `tests/fake_game.cpp`.
+`key` is the signature key; `call` is true when the signature points at a `CALL` to follow.

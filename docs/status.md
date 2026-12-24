@@ -3,11 +3,13 @@
 Version 2.0.12, Minecraft Bedrock 26.5x.
 
 ## Checks outside the game
+The test programs are not part of this repository.
+
 | Check | Result |
 |---|---|
 | Game signatures found in the 1.26.51 executable | 209 of 209 |
-| Comparison with the original DLL (`verify`) | 11,486 of 11,486 |
-| Fake game (`fake_game`) | 134 of 134 |
+| Comparison with the original DLL | 11,486 of 11,486 |
+| Simulated game | 134 of 134 |
 
 Six menu scenarios and four command cases were taken out of the reference because the bench that runs the original got them wrong. They are not verified.
 
@@ -17,8 +19,8 @@ The menu looks like the original. The rest has not been checked one by one in th
 ## Hooks
 The original installs 112 hooks; this version covers part of them. The hooks below were written from the original code.
 
-- **Covered by the fake game**: HUD, tick, keyboard, mouse, world, attack, chat, focus loss, inventory, damage, sent and received packets, tooltips, cursor, command list, Tab completion, camera (Freelook), view (Freelook, SnapLook), FOV (Zoom), sky color (NightMode, FogColor, WeatherChanger), time (TimeChanger), rain, light (DynamicLighting), fog distance and dropped items (NoRender), clouds (CloudChanger), particles, texture animation, interface scale, glint.
-- **Also covered by the fake game**: ViewModel, Nametag, TNTTimer (without a lit fuse), Nick, StickSensitivity and controller events, Subtitles, EntityCulling, BlockOutline and CustomCrosshair (only that the usual game drawing is kept or hidden), hidden parts of the Scoreboard, AntiSpam, MessageLogger, and the settings No climbing camera offset, Disable chat history keys, No inventory item animations.
+- **Covered by the simulated game**: HUD, tick, keyboard, mouse, world, attack, chat, focus loss, inventory, damage, sent and received packets, tooltips, cursor, command list, Tab completion, camera (Freelook), view (Freelook, SnapLook), FOV (Zoom), sky color (NightMode, FogColor, WeatherChanger), time (TimeChanger), rain, light (DynamicLighting), fog distance and dropped items (NoRender), clouds (CloudChanger), particles, texture animation, interface scale, glint.
+- **Also covered by the simulated game**: ViewModel, Nametag, TNTTimer (without a lit fuse), Nick, StickSensitivity and controller events, Subtitles, EntityCulling, BlockOutline and CustomCrosshair (only that the usual game drawing is kept or hidden), hidden parts of the Scoreboard, AntiSpam, MessageLogger, and the settings No climbing camera offset, Disable chat history keys, No inventory item animations.
 - **Written, never exercised**: ItemPhysics tumbling, the drawing of BlockOutline and CustomCrosshair in the world, hidden parts of BossBar, Chat, DaysPlayed and Position, Quick drop, Armor drop fix, No offhand auto place, Shift bypass, Old menu animation, Ignore F1, weather and atmosphere (WeatherChanger), gamma (Fullbright), item and armor color (GlintColor, HurtColor), swing speed (Swing), hotbar tooltips, vanilla coordinates and days played (DebugMenu), PaperDoll, chat scale, chat "Stay", VSync, skybox fix, smooth camera turning (CinematicCamera, Zoom).
 
 ## Known differences

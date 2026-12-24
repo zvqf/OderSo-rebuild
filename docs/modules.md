@@ -1,6 +1,6 @@
 # Modules
 
-Generated from the code by `tools/docgen.cpp`. 107 modules. See [status.md](status.md) for what works in the game.
+107 modules. See [status.md](status.md) for what works in the game.
 
 Every module also has: `enabled`, `favorite`, `Key` (shortcut), `Visible` (shown in the Arraylist) and `Reset settings`.
 

@@ -1,6 +1,6 @@
 # Global settings
 
-Generated from the code by `tools/docgen.cpp`. The "Global" tab of the menu. See [status.md](status.md) for those without effect.
+The "Global" tab of the menu. See [status.md](status.md) for those without effect.
 
 | Setting | Type | Default | Range or choices | Description |
 |---|---|---|---|---|

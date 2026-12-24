@@ -1,6 +1,6 @@
 #pragma once
 // Boundary with Minecraft. In the DLL, these functions go through addresses found by signature.
-// Everything goes through a Backend: src/game/Live.cpp connects it to the real game, the tests replace it with known values.
+// Everything goes through a Backend: src/game/Live.cpp connects it to the real game.
 #include <array>
 #include <map>
 #include <memory>

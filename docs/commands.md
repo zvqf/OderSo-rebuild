@@ -1,6 +1,6 @@
 # Commands
 
-Generated from the code by `tools/docgen.cpp`. Type `.` in the chat to list them; Tab completes. The prefix can be changed with the prefix command.
+Type `.` in the chat to list them; Tab completes. The prefix can be changed with the prefix command.
 
 | Command | Usage | Aliases | Description |
 |---|---|---|---|
